@@ -1,0 +1,201 @@
+{
+  "manager": [
+    {
+      "text": "Yeni proje için gereksinim toplamalısın.",
+      "options": [
+        {
+          "text": "Tamam!",
+          "next": "week1_req_part1"
+        }
+      ]
+    },
+    {
+      "text": "Proje takvimini çıkarman gerekiyor. Gantt Chart hazırla ve öncelikleri belirle.",
+      "options": [
+        {
+          "text": "Hemen başlıyorum.",
+          "next": "week6_gantt_plan"
+        }
+      ]
+    },
+    {
+      "text": "Haftalık raporları hazırladın mı?",
+      "options": [
+        {
+          "text": "Evet, gönderiyorum.",
+          "next": "week8_report"
+        }
+      ]
+    },
+    {
+      "text": "Proje kısıtları arasında denge kurmak zorundasın. Süre, bütçe ve kapsam — hangisinden feragat edeceksin?",
+      "options": [
+        {
+          "text": "Iron Triangle'ı dengede tutacağım.",
+          "next": "ch6_iron_triangle"
+        }
+      ]
+    },
+    {
+      "text": "Kaynak ihalesi başlıyor. Sınırlı bütçeyle en iyi takımı ve altyapıyı kurmak senin elinde.",
+      "options": [
+        {
+          "text": "Müzayedeye katılıyorum.",
+          "next": "ch6_resource_auction"
+        }
+      ]
+    },
+    {
+      "text": "Agile'a geçiyoruz. Sprint'leri planlamalı ve backlog'u organize etmelisin.",
+      "options": [
+        {
+          "text": "Sprint planlamasına başlıyorum.",
+          "next": "ch7_agile_sprint"
+        }
+      ]
+    }
+  ],
+  "it_support": [
+    {
+      "text": "Use Case Diagramını tamamladın mı?",
+      "options": [
+        {
+          "text": "Evet, gönderiyorum.",
+          "next": "week2_usecase_part1"
+        }
+      ]
+    },
+    {
+      "text": "Sistem mimarisi için network topolojisini kontrol et.",
+      "options": [
+        {
+          "text": "Tamam, kontrol ediyorum.",
+          "next": "week5_architecture_part2"
+        }
+      ]
+    },
+    {
+      "text": "Sistemin deployment mimarisini çizmen lazım. Sunucuları ve bağlantıları göster.",
+      "options": [
+        {
+          "text": "Deployment Diagram'ı hazırlıyorum.",
+          "next": "week8_deployment"
+        }
+      ]
+    },
+    {
+      "text": "Sistem çöktü ve müşteriler erişemiyor! Log'ları ve grafikleri inceleyip kök nedeni bulmalısın.",
+      "options": [
+        {
+          "text": "Hemen soruşturmaya başlıyorum.",
+          "next": "ch8_system_detective"
+        }
+      ]
+    },
+    {
+      "text": "Mimari kararlar vermemiz gerekiyor. Monolith mi, Microservices mı? Her seçimin bir sonucu var.",
+      "options": [
+        {
+          "text": "Mimari labirente giriyorum.",
+          "next": "ch5_architecture_maze"
+        }
+      ]
+    },
+    {
+      "text": "Yeni proje için teknoloji stack'i belirlemeliyiz. Doğru bileşenleri seçip uyumlu bir sistem kur.",
+      "options": [
+        {
+          "text": "Teknoloji tarifini hazırlıyorum.",
+          "next": "ch8_tech_stack_recipe"
+        }
+      ]
+    },
+    {
+      "text": "Sistemin katmanlı mimarisini doğru kurmalısın. Her bileşen doğru katmana yerleşmeli.",
+      "options": [
+        {
+          "text": "Mimari Tetris'e hazırım.",
+          "next": "ch6_layered_tetris"
+        }
+      ]
+    }
+  ],
+  "employee": [
+    {
+      "text": "Siparişlerin detaylarını kontrol etmelisin.",
+      "options": [
+        {
+          "text": "Hemen başlıyorum.",
+          "next": "week3_domain_part1"
+        }
+      ]
+    },
+    {
+      "text": "UX için kullanıcı geri bildirimlerini al.",
+      "options": [
+        {
+          "text": "Evet, alıyorum.",
+          "next": "week6_ui_part2"
+        }
+      ]
+    },
+    {
+      "text": "Tasarımı görselleştirmek için mockup yapmamız gerekiyor. Ekranları çizelim.",
+      "options": [
+        {
+          "text": "Hemen prototip hazırlıyorum.",
+          "next": "week7_prototype"
+        }
+      ]
+    },
+    {
+      "text": "OOP kavramlarını ne kadar iyi biliyorsun? Bulmacayı çözerek terminolojiyi pekiştir.",
+      "options": [
+        {
+          "text": "Bulmacayı çözüyorum.",
+          "next": "ch4_oop_crossword"
+        }
+      ]
+    }
+  ],
+  "customer": [
+    {
+      "text": "Yeni sipariş formu kullanıcı dostu değil.",
+      "options": [
+        {
+          "text": "Düzeltip gönderiyorum.",
+          "next": "week6_ui_part2"
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "text": "Diagramda eksik actor var, kontrol etmelisin.",
+      "options": [
+        {
+          "text": "Gözden geçiriyorum.",
+          "next": "week4_activity_part1"
+        }
+      ]
+    },
+    {
+      "text": "Nesnelerin hangi durumlarda ne yapacağını modellemen gerekiyor. State Diagram hazırla.",
+      "options": [
+        {
+          "text": "State Diagram'ı çiziyorum.",
+          "next": "week5_state_diagram"
+        }
+      ]
+    },
+    {
+      "text": "Gereksinimler çok hızlı geliyor! Hızlıca sınıflandırıp doğru yerlere yönlendirmelisin.",
+      "options": [
+        {
+          "text": "Konveyör bandına geçiyorum.",
+          "next": "ch2_req_conveyor"
+        }
+      ]
+    }
+  ]
+}

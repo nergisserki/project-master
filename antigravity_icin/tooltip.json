@@ -1,0 +1,66 @@
+[
+  {
+    "task_id": "week1_req_part1",
+    "tooltip": "Bu görev ile fonksiyonel ve fonksiyonel olmayan gereksinimleri öğrendiniz. Süre +2 gün, Bütçe -5%"
+  },
+  {
+    "task_id": "week2_usecase_part1",
+    "tooltip": "User Story ve Use Case kavramlarını öğrendiniz. Süre +1 gün, Score +60"
+  },
+  {
+    "task_id": "week3_domain_part1",
+    "tooltip": "Domain modeling ve class diagram çizimi öğrendiniz. Süre +2 gün, Score +70"
+  },
+  {
+    "task_id": "week5_state_diagram",
+    "tooltip": "State Diagram ile nesnelerin durum geçişlerini modellemeyi öğrendiniz. Süre +1 gün, Score +35"
+  },
+  {
+    "task_id": "week6_gantt_plan",
+    "tooltip": "Iron Triangle dengesini koruyarak Gantt Chart ile proje planı oluşturmayı öğrendiniz. Süre +2 gün, Score +60, Bütçe -6%"
+  },
+  {
+    "task_id": "week7_prototype",
+    "tooltip": "Low-fidelity ve high-fidelity mockup hazırlama yöntemlerini öğrendiniz. Süre +1 gün, Score +40, Bütçe -3%"
+  },
+  {
+    "task_id": "week8_deployment",
+    "tooltip": "Deployment Diagram ile sistemin fiziksel dağıtım mimarisini modellemeyi öğrendiniz. Süre +1 gün, Score +35, Bütçe -4%"
+  },
+  {
+    "task_id": "ch4_oop_crossword",
+    "tooltip": "OOP terminolojisini bulmaca çözerek pekiştirdiniz. Encapsulation, inheritance, polymorphism ve abstraction kavramlarını uyguladınız. Süre +4 gün, Score +35, Bütçe -2%"
+  },
+  {
+    "task_id": "ch6_iron_triangle",
+    "tooltip": "Iron Triangle dengesini yöneterek proje kısıtlarını (Süre-Bütçe-Kapsam) dengelemeyi öğrendiniz. Trade-off analizi yaptınız. Süre +7 gün, Score +55, Bütçe -3%"
+  },
+  {
+    "task_id": "ch6_resource_auction",
+    "tooltip": "Kaynak müzayedesinde bütçe yönetimi ve önceliklendirme yaptınız. Make vs Buy kararlarını deneyimlediniz. Süre +5 gün, Score +45, Bütçe -6%"
+  },
+  {
+    "task_id": "ch8_system_detective",
+    "tooltip": "Sistem arızasının kök nedenini log analizi ve performans grafikleriyle tespit ettiniz. Root cause analysis metodolojisini uyguladınız. Süre +8 gün, Score +60, Bütçe -4%"
+  },
+  {
+    "task_id": "ch2_req_conveyor",
+    "tooltip": "Zaman baskısı altında gereksinimleri hızlıca sınıflandırmayı öğrendiniz. Fonksiyonel vs non-fonksiyonel ayrımını refleks haline getirdiniz. Süre +4 gün, Score +35, Bütçe -2%"
+  },
+  {
+    "task_id": "ch5_architecture_maze",
+    "tooltip": "Mimari karar labirentinde Monolith vs Microservices, SQL vs NoSQL trade-off'larını deneyimlediniz. Her kararın bağlama bağlı olduğunu öğrendiniz. Süre +5 gün, Score +40, Bütçe -2%"
+  },
+  {
+    "task_id": "ch8_tech_stack_recipe",
+    "tooltip": "Teknoloji stack seçiminde bileşen uyumluluğunu ve entegrasyon prensiplerini öğrendiniz. Doğru kombinasyonlarla çalışan sistem kurdunuz. Süre +5 gün, Score +45, Bütçe -3%"
+  },
+  {
+    "task_id": "ch7_agile_sprint",
+    "tooltip": "Scrum framework'ünde sprint planlama, velocity hesaplama ve backlog yönetimi yaptınız. Time-boxing ve story point kavramlarını uyguladınız. Süre +8 gün, Score +60, Bütçe -4%"
+  },
+  {
+    "task_id": "ch6_layered_tetris",
+    "tooltip": "Katmanlı mimari prensiplerini (Presentation, Business Logic, Data Access, Database) doğru şekilde uygulamayı öğrendiniz. Katmanlar arası bağımlılıkları yönettiniz. Süre +6 gün, Score +50, Bütçe -3%"
+  }
+]

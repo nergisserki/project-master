@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sistem Analizi ve Tasarım dersi için etkileşimli eğitim oyunu. 20 mini-oyun ile SDLC, UML, OOP, Agile konularını öğren!">
+  <title>🎮 Sistem Analizi — Pixel Agents Eğitim Oyunu</title>
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+  <div id="game-container">
+
+    <!-- ===== BAŞLANGIÇ EKRANI ===== -->
+    <div id="start-screen" class="screen active">
+      <h1>⚡ PIXEL AGENTS</h1>
+      <h2>Sistem Analizi & Tasarım</h2>
+      <p style="font-size:7px;color:var(--text-dim);max-width:400px;text-align:center;line-height:2;margin-top:10px">
+        7 haftalık proje yolculuğunda 20 mini-oyunla<br>
+        gereksinim analizi, UML, OOP, mimari ve Agile öğren!
+      </p>
+      <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;justify-content:center">
+        <button id="new-game-btn" class="pixel-btn gold">🎮 Yeni Oyun</button>
+        <button id="continue-btn" class="pixel-btn accent2" style="display:none">▶ Devam Et</button>
+      </div>
+      <div style="margin-top:40px;font-size:6px;color:var(--text-dim);line-height:2">
+        <p>📋 20 Görev | 🎯 17 Mini-Oyun Türü | 📅 7 Hafta</p>
+        <p>sorting · ordering · wiring · memory · bug_smasher · minesweeper</p>
+        <p>tower · crossword · balance_beam · auction · detective</p>
+        <p>conveyor · maze · recipe · timeline · tetris_layers</p>
+      </div>
+    </div>
+
+    <!-- ===== HUB EKRANI ===== -->
+    <div id="hub-screen" class="screen">
+      <!-- Header -->
+      <div class="hub-header">
+        <div>
+          <div id="hub-week-title" class="week-title">Hafta 1</div>
+          <div id="hub-week-theme" class="week-theme">📋 Gereksinim Analizi</div>
+        </div>
+        <div style="font-size:7px;color:var(--text-dim)" id="hub-week-msg"></div>
+      </div>
+
+      <!-- Metrik Barları -->
+      <div class="metrics-bar">
+        <div class="metric">
+          <span class="metric-icon">⏱</span>
+          <span style="font-size:7px">Süre:</span>
+          <div class="metric-bar-bg"><div class="metric-bar-fill time" style="width:100%"></div></div>
+          <span class="metric-value time">60 gün</span>
+        </div>
+        <div class="metric">
+          <span class="metric-icon">💰</span>
+          <span style="font-size:7px">Bütçe:</span>
+          <div class="metric-bar-bg"><div class="metric-bar-fill budget" style="width:100%"></div></div>
+          <span class="metric-value budget">%100</span>
+        </div>
+        <div class="metric">
+          <span class="metric-icon">⭐</span>
+          <span style="font-size:7px">Skor:</span>
+          <div class="metric-bar-bg"><div class="metric-bar-fill score" style="width:0%"></div></div>
+          <span class="metric-value score">0 puan</span>
+        </div>
+        <div class="metric">
+          <span class="metric-icon">😊</span>
+          <span style="font-size:7px">Memnuniyet:</span>
+          <div class="metric-bar-bg"><div class="metric-bar-fill satisfaction" style="width:50%"></div></div>
+          <span class="metric-value satisfaction">%50</span>
+        </div>
+      </div>
+
+      <!-- Hub İçerik -->
+      <div class="hub-content">
+        <!-- NPC Panel -->
+        <div class="npc-panel">
+          <h3>👥 NPC'ler</h3>
+          <div id="npc-list"></div>
+        </div>
+
+        <!-- Görev Panel -->
+        <div class="task-panel" id="task-panel-area">
+          <h3>📋 Bu Haftanın Görevleri</h3>
+          <div class="task-grid" id="task-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== MİNİ-OYUN EKRANI ===== -->
+    <div id="minigame-screen" class="screen">
+      <div class="minigame-header">
+        <span id="mg-title" class="mg-title">Mini-Oyun</span>
+        <span id="mg-timer" class="mg-timer"></span>
+        <div>
+          <span id="mg-score-display" class="mg-score"></span>
+          <button class="pixel-btn danger" style="font-size:7px;padding:6px 10px;margin-left:8px" onclick="GameEngine.renderHub()">✕ Çık</button>
+        </div>
+      </div>
+      <div class="minigame-area">
+        <div class="minigame-content" id="minigame-content"></div>
+      </div>
+    </div>
+
+    <!-- ===== SONUÇ EKRANI ===== -->
+    <div id="result-screen" class="screen">
+      <div class="result-box" id="result-box"></div>
+    </div>
+
+    <!-- ===== DİYALOG OVERLAY ===== -->
+    <div class="dialog-overlay" id="dialog-overlay">
+      <div class="dialog-box">
+        <div class="dialog-npc">
+          <span class="npc-avatar">👨‍💼</span>
+          <span class="npc-name">NPC</span>
+        </div>
+        <div class="dialog-text">Merhaba!</div>
+        <div class="dialog-options"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JS Dosyaları -->
+  <script src="js/data.js?v=2"></script>
+  <script src="js/minigames.js?v=2"></script>
+  <script src="js/engine.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "theme": "📋 Gereksinim Analizi",
+      "day_start": "Proje başlıyor! Müşterinin ne istediğini anlamalısın. NPC'lerle konuş ve gereksinimleri topla.",
+      "available_tasks": ["ch2_req_func", "ch2_req_nonfunc", "ch2_scenario_req", "ch2_req_conveyor"],
+      "day_end": {
+        "summary": "Gereksinim analizi tamamlandı.",
+        "metrics_update": { "time": -3, "budget": -4, "customer_satisfaction": 10 },
+        "next_day_tasks": ["ch2_usecase_modeling", "ch2_process_cleanup"]
+      }
+    },
+    {
+      "week": 2,
+      "theme": "🎭 Use Case & Süreç Modelleme",
+      "day_start": "Aktörleri ve senaryoları modelleme zamanı. Süreçlerdeki darboğazları tespit et.",
+      "available_tasks": ["ch2_usecase_modeling", "ch2_process_cleanup", "ch2_testing_stages"],
+      "day_end": {
+        "summary": "Use Case modelleme ve süreç analizi tamamlandı.",
+        "metrics_update": { "time": -4, "budget": -5, "customer_satisfaction": 15 },
+        "next_day_tasks": ["ch3_erd_design", "ch3_sequence_diagram"]
+      }
+    },
+    {
+      "week": 3,
+      "theme": "🗃️ Veri & Etkileşim Modelleme",
+      "day_start": "Veriler projenin temeli. ER diyagramı ve Sequence Diagram ile modelle.",
+      "available_tasks": ["ch3_erd_design", "ch3_sequence_diagram", "ch3_state_machine"],
+      "day_end": {
+        "summary": "Veri modelleme ve etkileşim diyagramları tamamlandı.",
+        "metrics_update": { "time": -5, "budget": -6, "customer_satisfaction": 20 },
+        "next_day_tasks": ["ch4_class_diagram", "ch4_oop_crossword"]
+      }
+    },
+    {
+      "week": 4,
+      "theme": "🧬 Nesne Yönelimli Analiz",
+      "day_start": "Sınıf diyagramları ve OOP prensipleriyle tasarımı güçlendir.",
+      "available_tasks": ["ch4_class_diagram", "ch4_oop_crossword"],
+      "day_end": {
+        "summary": "OOP analiz ve class diagram tamamlandı.",
+        "metrics_update": { "time": -3, "budget": -3, "customer_satisfaction": 10 },
+        "next_day_tasks": ["ch5_architecture_maze", "ch3_system_tower"]
+      }
+    },
+    {
+      "week": 5,
+      "theme": "🏗️ Mimari Tasarım",
+      "day_start": "Sistem mimarisini sağlam temeller üzerine kur. Mimari kararları ver!",
+      "available_tasks": ["ch5_architecture_maze", "ch3_system_tower", "ch6_layered_tetris"],
+      "day_end": {
+        "summary": "Mimari tasarım kararları verildi.",
+        "metrics_update": { "time": -5, "budget": -5, "customer_satisfaction": 15 },
+        "next_day_tasks": ["ch6_iron_triangle", "ch6_resource_auction"]
+      }
+    },
+    {
+      "week": 6,
+      "theme": "📊 Proje Yönetimi & Kaynaklar",
+      "day_start": "Iron Triangle dengesini koru, kaynakları akıllıca yönet!",
+      "available_tasks": ["ch6_iron_triangle", "ch6_resource_auction", "ch7_agile_sprint"],
+      "day_end": {
+        "summary": "Proje yönetimi ve kaynak planlaması tamamlandı.",
+        "metrics_update": { "time": -6, "budget": -7, "customer_satisfaction": 20 },
+        "next_day_tasks": ["ch8_tech_stack_recipe", "ch8_system_detective"]
+      }
+    },
+    {
+      "week": 7,
+      "theme": "🚀 Deployment & Final",
+      "day_start": "Teknoloji stack'ini seç, sistemi test et ve canlıya al!",
+      "available_tasks": ["ch8_tech_stack_recipe", "ch8_system_detective"],
+      "day_end": {
+        "summary": "Proje tamamlandı! Tüm sistem analizi süreçlerini başarıyla yönettiniz.",
+        "metrics_update": { "time": 0, "budget": 0, "customer_satisfaction": 25 },
+        "next_day_tasks": []
+      }
+    }
+  ],
+  "metrics_initial": {
+    "time_remaining": 60,
+    "budget_remaining": 100,
+    "total_score": 0,
+    "customer_satisfaction": 50
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "tasks": [
+    {
+      "id": "ch2_req_func",
+      "title": "Gereksinim Avı: Fonksiyonel İstekler",
+      "npc": "manager",
+      "ui": "sorting",
+      "description": "Kullanıcının sisteme dair isteklerini analiz edip 'Fonksiyonel' olanları ayıkla.",
+      "learning": "Fonksiyonel gereksinimler",
+      "duration_days": 1,
+      "outcome": { "time": 5, "score": 25, "budget": -2 }
+    },
+    {
+      "id": "ch2_req_nonfunc",
+      "title": "Gizli Kriterler: Non-Fonksiyonel Gereksinimler (NFR)",
+      "npc": "employee",
+      "ui": "sorting",
+      "description": "Sistemin nasıl çalışması gerektiğine dair kalite özelliklerini (performans, güvenlik vb.) sınıflandır.",
+      "learning": "Non-Fonksiyonel gereksinimler (FURPS+)",
+      "duration_days": 1,
+      "outcome": { "time": 5, "score": 30, "budget": -3 }
+    },
+    {
+      "id": "ch2_scenario_req",
+      "title": "Kayıp Senaryo: Gereksinimleri Dizme",
+      "npc": "qa",
+      "ui": "ordering",
+      "description": "Kullanıcının anlattığı karmaşık senaryoyu analiz edip olayları doğru sıraya koy.",
+      "learning": "Senaryodan gereksinime",
+      "duration_days": 1,
+      "outcome": { "time": 8, "score": 40, "budget": -2 }
+    },
+    {
+      "id": "ch2_usecase_modeling",
+      "title": "Aktörlerin Yolu: Use Case Modelleme",
+      "npc": "manager",
+      "ui": "miner",
+      "description": "Sistem sınırlarını belirle ve Aktörleri doğru Use Case'lerle eşleştirerek diyagramı tamamla.",
+      "learning": "Use Case Modelleme",
+      "duration_days": 2,
+      "outcome": { "time": 12, "score": 60, "budget": -5 }
+    },
+    {
+      "id": "ch2_testing_stages",
+      "title": "Kalite Doğrulama: Yazılım Test Seviyeleri (Bug Avı)",
+      "npc": "qa",
+      "ui": "bug_smasher",
+      "description": "Test seviyelerine (Birim, Entegrasyon, Sistem, UAT) göre doğru araçları kuşan ve tüm sistem bug'larını temizle.",
+      "learning": "Yazılım test düzeyleri",
+      "duration_days": 1,
+      "outcome": { "time": 9, "score": 55, "budget": -4 }
+    },
+    {
+      "id": "ch3_system_tower",
+      "title": "Sistem Kulesi: Nihai Mimari Rekabeti",
+      "npc": "manager",
+      "ui": "tower",
+      "description": "Müşteri bizden kararlı, güvenli ve yüksek performanslı bir mimari bekliyor. Kuleyi inşa et ve rakip takımı geride bırak.",
+      "learning": "Sistem mimarisinde kararlılık, güvenlik, performans dengesi",
+      "duration_days": 1,
+      "outcome": { "time": 10, "score": 75, "budget": -5 }
+    },
+    {
+      "id": "ch3_sequence_diagram",
+      "title": "Mesaj Trafiği: Sequence Diagram Operasyonu",
+      "npc": "it_support",
+      "ui": "wiring",
+      "description": "Nesneler arası mesaj kablolarını doğru sırayla bağlayarak rakibin hatasını avantaja çevir.",
+      "learning": "Sequence Diagram ile etkileşim modelleme",
+      "duration_days": 2,
+      "outcome": { "time": 7, "score": 50, "budget": -4 }
+    },
+    {
+      "id": "ch3_erd_design",
+      "title": "Veri Mimarı: ER Diyagramı Tasarımı",
+      "npc": "employee",
+      "ui": "memory",
+      "description": "Hafıza kartlarını çevirerek kavram-tanım çiftlerini eşleştir ve temiz bir veri modeli kur.",
+      "learning": "ER Diyagramı ile kavramsal veri modelleme",
+      "duration_days": 2,
+      "outcome": { "time": 8, "score": 55, "budget": -5 }
+    },
+    {
+      "id": "ch3_state_machine",
+      "title": "Durum Makinesi: Siparişin Yaşam Döngüsü",
+      "npc": "manager",
+      "ui": "ordering",
+      "description": "Sipariş nesnesinin uçtan uca yaşam döngüsünü (State Machine Diagram) doğru sırayla üretim bandına diz.",
+      "learning": "State Machine Diagram ile nesne durumlarını (states) modelleme",
+      "duration_days": 1,
+      "outcome": { "time": 5, "score": 45, "budget": -2 }
+    },
+    {
+      "id": "ch4_class_diagram",
+      "title": "Sınıf Diyagramı: Bug Smasher",
+      "npc": "employee",
+      "ui": "bug_smasher",
+      "description": "Sınıf Diyagramı kavramlarını düzelterek hataları çekiçle! (Class, Attribute, Method, Kalıtım).",
+      "learning": "Class Diagram bileşenleri",
+      "duration_days": 1,
+      "outcome": { "time": 6, "score": 40, "budget": -3 }
+    },
+    {
+      "id": "ch2_process_cleanup",
+      "title": "Eski Süreci Temizleme (Darboğaz Avı)",
+      "npc": "employee",
+      "ui": "minesweeper",
+      "description": "Şirketin mevcut iş akış şemasında sistemi kilitleyen darboğazlar var. Izgaradaki gereksiz süreçleri (mayınları) bul ve sağlıklı iş akışını ortaya çıkar!",
+      "learning": "İş akış şemasındaki tıkanıklıkları (bottlenecks) tespit etme",
+      "duration_days": 1,
+      "outcome": { "time": 15, "score": 60, "budget": -5 }
+    },
+    {
+      "id": "ch4_oop_crossword",
+      "title": "Kavram Labirenti: OOP Bulmacası",
+      "npc": "employee",
+      "ui": "crossword",
+      "description": "Nesne yönelimli programlama terimlerini çapraz bulmacaya yerleştir. İpuçlarından doğru kavramı bulup yaz!",
+      "learning": "OOP terminolojisi: encapsulation, inheritance, polymorphism, abstraction",
+      "duration_days": 1,
+      "hints": [
+        "Bir nesnenin iç detaylarını gizlemesi = ?",
+        "Alt sınıfın üst sınıftan özellik alması = ?",
+        "Aynı mesaja farklı nesnelerin farklı tepki vermesi = ?"
+      ],
+      "outcome": { "time": 4, "score": 35, "budget": -2 }
+    },
+    {
+      "id": "ch6_iron_triangle",
+      "title": "Üçlü Denge: Proje Yönetimi Simülasyonu",
+      "npc": "manager",
+      "ui": "balance_beam",
+      "description": "10 kritik karar boyunca Iron Triangle'ı dengede tut. Süre, bütçe ve kapsam arasındaki trade-off'ları yönet!",
+      "learning": "Iron Triangle (Scope-Time-Cost), proje kısıtları, stakeholder yönetimi",
+      "duration_days": 2,
+      "hints": [
+        "Her 'evet' kapsamı büyütür ama süre ve bütçeyi zorlar.",
+        "Müşteriye 'hayır' demek bazen projeyi kurtarır.",
+        "Pazarlık seçeneği genellikle en dengeli sonucu verir.",
+        "Bir kenar %80'i geçerse proje risk altına girer!"
+      ],
+      "outcome": { "time": 7, "score": 55, "budget": -3 }
+    },
+    {
+      "id": "ch6_resource_auction",
+      "title": "Kaynak Müzayedesi: Bütçe Savaşı",
+      "npc": "manager",
+      "ui": "auction",
+      "description": "100 birim bütçeyle müzayededen en iyi proje kaynaklarını topla. Rakip takımlar da aynı kaynakları istiyor!",
+      "learning": "Kaynak planlama, bütçe yönetimi, Make vs Buy, maliyet-fayda analizi",
+      "duration_days": 1,
+      "hints": [
+        "Veritabanı sunucusu olmadan proje çalışmaz — onu kaçırma!",
+        "Rakibin çok istediği kaynağı pahalıya aldırtarak bütçesini tüketebilirsin.",
+        "Bazı araçların açık kaynak alternatifi var — lüks versiyonu almak şart değil.",
+        "Bütçenin %20'sini yedekte tut — beklenmedik ihtiyaçlar çıkabilir."
+      ],
+      "outcome": { "time": 5, "score": 45, "budget": -6 }
+    },
+    {
+      "id": "ch8_system_detective",
+      "title": "Sistem Dedektifi: Arıza Soruşturması",
+      "npc": "it_support",
+      "ui": "detective",
+      "description": "Sistem çöktü! Log'ları, grafikleri ve kullanıcı raporlarını analiz ederek kök nedeni bul ve raporla.",
+      "learning": "Root cause analysis, log analizi, performance monitoring, problem çözme metodolojisi",
+      "duration_days": 2,
+      "hints": [
+        "Log dosyasındaki zaman damgaları olayların sırasını gösterir.",
+        "Kullanıcı şikayetleri semptomları, log'lar nedenleri anlatır.",
+        "Performans grafiğindeki ani sıçrama noktası kritik ipucudur.",
+        "Korelasyon ≠ nedensellik — birden fazla kanıtla destekle."
+      ],
+      "outcome": { "time": 8, "score": 60, "budget": -4 }
+    },
+    {
+      "id": "ch2_req_conveyor",
+      "title": "Gereksinim Fabrikası: Hızlı Ayıklama",
+      "npc": "qa",
+      "ui": "conveyor",
+      "description": "Konveyör bandından akan gereksinimleri hızlıca doğru istasyonlara yönlendir. Geç kalırsan düşer!",
+      "learning": "Hızlı gereksinim sınıflandırma refleksi, fonksiyonel vs non-fonksiyonel ayrımı",
+      "duration_days": 1,
+      "hints": [
+        "'Sistem şunu yapmalı' → Fonksiyonel.",
+        "'Sistem şu kadar hızlı olmalı' → Non-Fonksiyonel (Performans).",
+        "'Yalnızca X teknolojisi kullanılacak' → Kısıt.",
+        "Emin değilsen hızlı karar ver — kaçırmak daha kötü!"
+      ],
+      "outcome": { "time": 4, "score": 35, "budget": -2 }
+    },
+    {
+      "id": "ch5_architecture_maze",
+      "title": "Mimari Labirent: Karar Yolculuğu",
+      "npc": "it_support",
+      "ui": "maze",
+      "description": "Her kavşakta bir mimari karar: doğru seçim çıkışa götürür, yanlış seçim çıkmaz sokağa! En az hatayla çık.",
+      "learning": "Mimari karar verme: Monolith vs Microservices, SQL vs NoSQL, REST vs GraphQL trade-off'ları",
+      "duration_days": 1,
+      "hints": [
+        "Küçük takım + basit proje = Monolith genellikle yeter.",
+        "Yüksek trafikli, bağımsız ölçeklenmesi gereken servisler = Microservices.",
+        "İlişkisel veri + ACID gereksinimi = SQL.",
+        "Her kararın bağlamı farklıdır — 'her zaman doğru' cevap yoktur."
+      ],
+      "outcome": { "time": 5, "score": 40, "budget": -2 }
+    },
+    {
+      "id": "ch8_tech_stack_recipe",
+      "title": "Teknoloji Tarifi: Stack Simyası",
+      "npc": "it_support",
+      "ui": "recipe",
+      "description": "Doğru teknoloji bileşenlerini birleştirerek çalışan bir sistem inşa et. Uyumsuz bileşenler kazanı patlatır!",
+      "learning": "Teknoloji stack seçimi, bileşen uyumluluğu, sistem entegrasyonu",
+      "duration_days": 1,
+      "hints": [
+        "Aynı katmanda iki yarışan framework kullanma (React + Angular = patlama).",
+        "Cache (Redis) + veritabanı birlikte performansı artırır.",
+        "OAuth, JWT'den daha kapsamlı ama daha karmaşıktır.",
+        "Cloud seçimi (AWS/Azure) hosting stratejisini belirler."
+      ],
+      "outcome": { "time": 5, "score": 45, "budget": -3 }
+    },
+    {
+      "id": "ch7_agile_sprint",
+      "title": "Sprint Planlama: Scrum Simülasyonu",
+      "npc": "manager",
+      "ui": "timeline",
+      "description": "Product Backlog'daki user story'leri sprint'lere dağıt. Velocity'ye dikkat et, sprint kapasitesini aşma!",
+      "learning": "Scrum framework: Sprint, Backlog, Velocity, Story Points, Burndown Chart",
+      "duration_days": 2,
+      "hints": [
+        "Her sprint'in sabit bir süresi (time-box) vardır.",
+        "Velocity = bir sprint'te tamamlanan toplam story point.",
+        "Öncelik sıralamasına göre yukarıdan aşağı seç.",
+        "Sprint kapasitesini aşarsan takım burnout olur!"
+      ],
+      "outcome": { "time": 8, "score": 60, "budget": -4 }
+    },
+    {
+      "id": "ch6_layered_tetris",
+      "title": "Katmanlı Mimari: Mimari Tetris",
+      "npc": "it_support",
+      "ui": "tetris_layers",
+      "description": "Düşen bileşenleri doğru mimari katmana yerleştir. Controller → Service → Repository → Database sıralamasını boz bozma!",
+      "learning": "Layered Architecture: Presentation, Business Logic, Data Access, Database katmanları",
+      "duration_days": 1,
+      "hints": [
+        "UI bileşenleri Presentation katmanında olmalı.",
+        "İş kuralları Business Logic katmanında kalmalı.",
+        "Veritabanı erişim kodu Data Access katmanına ait.",
+        "Katmanlar arası iletişim yalnızca komşu katmanlarla olmalı."
+      ],
+      "outcome": { "time": 6, "score": 50, "budget": -3 }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "tasks": [
+    {
+      "id": "week4_sequence_diagram",
+      "title": "Sequence Diagram Oluşturma",
+      "npc": "it_support",
+      "ui": "diagram_builder",
+      "description": "Sipariş sürecinin Sequence Diagram'ını çiz. Aktörler (Müşteri, Sistem, Veritabanı) arasındaki mesaj akışlarını ve yaşam çizgilerini (lifelines) doğru sırayla modelleyerek nesne etkileşimlerini görselleştir.",
+      "learning": "Sequence Diagram ile nesneler arası etkileşim modelleme: lifeline, message, activation bar, alt/opt/loop combined fragments kavramları",
+      "duration_days": 2,
+      "hints": [
+        "Her aktörün bir lifeline'ı (yaşam çizgisi) olmalı.",
+        "Senkron mesajlar dolu ok ucu, asenkron mesajlar açık ok ucu ile gösterilir.",
+        "Dönüş mesajlarını (return) kesikli çizgi ile göster.",
+        "Alt (alternative) fragment ile koşullu dallanmaları modelleyebilirsin."
+      ],
+      "outcome": {
+        "time": 4,
+        "score": 50,
+        "budget": -4
+      }
+    },
+    {
+      "id": "week3_erd_design",
+      "title": "ER Diyagramı Tasarımı",
+      "npc": "employee",
+      "ui": "erd_editor",
+      "description": "Şirketin veritabanı yapısını modellemek için bir ER (Entity-Relationship) Diyagramı tasarla. Varlıkları (entities), nitelikleri (attributes) ve aralarındaki ilişkileri (relationships) belirleyerek kavramsal veri modelini oluştur.",
+      "learning": "ER Diyagramı ile kavramsal veri modelleme: entity, attribute (primary key, composite, derived, multivalued), relationship (1:1, 1:N, M:N), cardinality ve participation constraints kavramları",
+      "duration_days": 2,
+      "hints": [
+        "Her entity'nin mutlaka bir primary key attribute'u olmalı.",
+        "İlişki türlerini (1:1, 1:N, M:N) doğru belirle.",
+        "Weak entity'lerin partial key ve identifying relationship'e ihtiyacı vardır.",
+        "Türetilmiş (derived) attribute'lar kesikli çizgi ile gösterilir."
+      ],
+      "outcome": {
+        "time": 5,
+        "score": 55,
+        "budget": -5
+      }
+    },
+    {
+      "id": "ch3_state_machine",
+      "title": "Durum Makinesi: Siparişin Yaşam Döngüsü",
+      "npc": "manager",
+      "ui": "ordering",
+      "description": "Sipariş nesnesinin uçtan uca yaşam döngüsünü (State Machine Diagram) doğru sırayla üretim bandına diz.",
+      "learning": "State Machine Diagram ile nesne durumlarını (states) ve geçişleri (transitions) modelleme.",
+      "duration_days": 1,
+      "hints": [
+        "Sipariş önce 'Oluşturulur'.",
+        "Ardından ödeme 'Beklenir' ve 'Onaylanır'.",
+        "Sonra sipariş 'Hazırlanır', 'Kargoya Verilir' ve en son 'Teslim Edilir'."
+      ],
+      "outcome": {
+        "time": 5,
+        "score": 45,
+        "budget": -2
+      }
+    }
+  ],
+  "dialogues": {
+    "it_support": [
+      {
+        "text": "Sipariş sürecinin nasıl işlediğini görselleştirmemiz lazım. Nesneler arası mesaj akışını çizebilir misin?",
+        "options": [
+          {
+            "text": "Sequence Diagram'ı hemen çiziyorum.",
+            "next": "week4_sequence_diagram"
+          }
+        ]
+      }
+    ],
+    "employee": [
+      {
+        "text": "Veritabanı yapımızı düzenli bir şekilde modellemeliyiz. Varlıkları ve ilişkileri çıkarabilir misin?",
+        "options": [
+          {
+            "text": "ER Diyagramını hemen tasarlıyorum.",
+            "next": "week3_erd_design"
+          }
+        ]
+      }
+    ]
+  },
+  "tooltips": [
+    {
+      "task_id": "week4_sequence_diagram",
+      "tooltip": "Sequence Diagram ile nesneler arası etkileşimleri ve mesaj akışlarını modellemeyi öğrendiniz. Lifeline, activation bar ve combined fragment kavramlarını uyguladınız. Süre +4 gün, Score +50, Bütçe -4%"
+    },
+    {
+      "task_id": "week3_erd_design",
+      "tooltip": "ER Diyagramı ile kavramsal veri modellemeyi öğrendiniz. Entity, attribute, relationship ve cardinality kavramlarını uyguladınız. Süre +5 gün, Score +55, Bütçe -5%"
+    },
+    {
+      "task_id": "ch3_state_machine",
+      "tooltip": "Sipariş Durum Makinesi (State Machine) tasarlandı! Bir nesnenin farklı olaylarla (events) hangi durumlara (states) geçtiğini modellediniz. Süre +5 gün, Score +45, Bütçe -2%"
+    }
+  ]
+}
